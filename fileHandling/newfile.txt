@@ -1,0 +1,6 @@
+My name is Kartik
+I am learning Web Development at Credible AcademyThis data is from append file 
+Bye bye
+
+This data is from append file 
+Bye bye
