@@ -9,8 +9,9 @@
     
 
     <h1>    
-            Result here Welcome <?php echo $_GET["name"]; ?><br>
-            Your email address is: <?php echo $_GET["email"]; ?>
+    Result here Welcome <?php echo $_GET["name"]; ?><br>
+    Your email address is: <?php echo $_GET["email"]; ?><br>
+    Mobile : <?php echo $_GET["mobile"];?><br>
     </h1>
 
 </body>
